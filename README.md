@@ -1,1 +1,0 @@
-# piramid_game_sqlite
